@@ -1,0 +1,6 @@
+- Python 3.11+, standard library only (no pip packages except pytest for tests).
+- Run the module: `python summary.py orders.csv`. Run the tests: `pytest`.
+- All money is `Decimal`, never float. Round half-up with `quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)`.
+- Read every file with `encoding="utf-8-sig"`. Take file paths from arguments, never hard-code them.
+- Never drop a bad row silently: print a warning with its order_id, skip it, and exit with code 1 at the end.
+- Ask before changing SPEC.md or anything in tests/.
